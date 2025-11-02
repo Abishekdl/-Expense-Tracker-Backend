@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+.DS_Store
+expense-tracker-85f02-firebase-adminsdk-fbsvc-e5f93a297a.json
+*-firebase-adminsdk-*.jirebase-adminsdk-fbsvc-e5f93a297a.json
+package-lock.json
+package.json
+.env.example
